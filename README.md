@@ -15,7 +15,7 @@ With Python 3.11 installed, open a terminal in the repository folder and run:
 ```bash
 cd src
 pip install -r requirements.txt
-jupyter notebook data-workflow.ipynb
+jupyter notebook data_workflow.ipynb
 ```
 
 In Jupyter, select the Python 3 kernel and run all cells from top to bottom.
